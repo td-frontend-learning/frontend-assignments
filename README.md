@@ -24,3 +24,8 @@
 ## Assignment 8:
 <img width="810" height="798" alt="image" src="https://github.com/user-attachments/assets/7fb576fc-d9f7-43de-a190-9b1a06e90ba5" />
 
+## Assignment 9:
+<img width="830" height="660" alt="Screen Shot 2026-04-04 at 19 41 08 PM" src="https://github.com/user-attachments/assets/4eb688d9-7572-4faa-a5fa-76e4325b5f5a" />
+
+## Assignment 10:
+<img width="809" height="685" alt="Screen Shot 2026-04-04 at 19 41 21 PM" src="https://github.com/user-attachments/assets/f0a0c481-b461-4231-9375-75069e72842f" />
