@@ -4,7 +4,7 @@
 <img width="801" height="785" alt="image" src="https://github.com/user-attachments/assets/b11c6b5e-368e-45cb-8695-de05419a3397" />
 
 ## Assignment 2: Fundamentals 02
-<img width="894" height="442" alt="image" src="https://github.com/user-attachments/assets/daabed7d-c93e-4e5b-b955-d15c536811a0" />
+<img width="822" height="675" alt="image" src="https://github.com/user-attachments/assets/e6c4318e-f209-42d0-817c-66634b8cee17" />
 
 ## Assignment 3: Alert Component
 <img width="837" height="796" alt="image" src="https://github.com/user-attachments/assets/efc152ea-2ef8-46a8-9aef-766cd1bcc652" />
